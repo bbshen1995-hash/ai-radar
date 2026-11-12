@@ -522,9 +522,13 @@
       "why": "小盤升級走二手，HX Stomp 排在第一順位",
       "stop_when": "購入或改變方案",
       "since": "2026-09-24",
-      "status": "等待中",
-      "last_checked": "2026-11-05",
+      "status": "已命中",
+      "last_checked": "2026-11-12",
       "history": [
+        {
+          "date": "2026-11-12",
+          "text": "命中。FB 二手樂器社團 11/11 前後出現個人賣家 HX Stomp，掛牌 13,000，新北市，含 USB 2in1、無盒書、有使用痕跡，跨三個社團重貼。11/12 查核時未標售出。"
+        },
         {
           "date": "2026-09-24",
           "text": "依你指示，觸發價由 16,000 改為 15,000，約是公司貨新品 23,500 的六成四。"
@@ -544,7 +548,7 @@
       "stop_when": "購入或改變方案",
       "since": "2026-09-24",
       "status": "等待中",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-11-12",
       "history": [
         {
           "date": "2026-09-24",
@@ -561,7 +565,7 @@
       "stop_when": "Claude 可直接讀 Reddit，或不再需要 Reddit 資料",
       "since": "2026-10-07",
       "status": "等待中",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-11-12",
       "history": [
         {
           "date": "2026-10-07",
@@ -577,6 +581,286 @@
 <script type="application/json" id="weekly-reports">
 {
   "reports": [
+    {
+      "week": "2026-11-12",
+      "schema": 2,
+      "range": {
+        "from": "2026-11-04",
+        "to": "2026-11-12"
+      },
+      "items": [
+        {
+          "tier": "headline",
+          "domain": "ai",
+          "tags": [
+            "new",
+            "access"
+          ],
+          "extended": false,
+          "title": "Claude Fable 5.2 上線，Pro 這週可多用 Fable",
+          "lead": "Anthropic 11/9 發表 Fable 5.2，宣稱寫程式、推理與操作電腦都比 5.1 強，輸出快約三成。發表週給付費方案額外的 Fable 用量；10/30 起 Max 方案也已改名重整。",
+          "what": "Fable 5.2 是一般使用者可用的版本，模型代號 claude-fable-5-2。API 價格每百萬 token 輸入 8 美元、輸出 40 美元；快速模式加倍。另一版 Mythos 5.2 安全防護較少，只開放給通過資安或生命科學審核的機構。\n\n官方數字：SWE v2 程式代理 69.9%，5.1 是 56.3%。OSWorld 2.1 電腦操作 89.3%，5.1 是 83.5%。安全分類器誤擋減少約 55%。Claude App 與 Claude Code 的預設推理強度是 Medium。\n\n發表週促銷：Pro 與 Team 標準席位，Fable 最多可用到每週上限的一半。含 Fable 的方案依訂閱時間長短，獲得 1 到 3 次 Fable 額度重置。\n\n方案方面，10/30 起 Max 5x 改名 Max（100 美元）。Max 20x 改名 Ultra（200 美元），價格都不變。通過驗證的 Ultra 帳號取消五小時上限，只剩每週上限，約是 Pro 的 10 倍。Ultra 另有獨立的 Fable 每週上限。",
+          "why": "日常工作卡住的通常是額度，不是排行榜。這兩週的變化集中在額度規則：Fable 有獨立的週上限，五小時窗只在最高的 Ultra 拿掉。\n\n方案改名發生在 10/30，上期漏報，這期一起補上。",
+          "relation": "你目前用的是 Pro，方案改名不影響你。這週促銷讓 Pro 能把每週一半的額度用在 Fable，重置次數看你的訂閱時間。\n\n你 11/11 剛要額度工具多顯示一條每週 Fable。這週那條數字會因為重置而跳動，判讀時要扣掉促銷。若哪天考慮升級，要注意現在的 Max 仍有五小時上限，拿掉五小時上限的是 Ultra。",
+          "limits": "跑分全部是 Anthropic 自述。促銷的結束日、重置次數的換算規則，官方頁都沒寫。\n\nUltra 的條件取自官方說明頁。Max 保留五小時上限這點，來自第三方整理，沒有讀到 Max 的官方說明頁。Fable 5.2 的上下文長度，發表頁沒寫。",
+          "dates": {
+            "event": "2026-11-09",
+            "published": "2026-11-09",
+            "checked": "2026-11-12"
+          },
+          "verdict": {
+            "level": "passive",
+            "practice": "不用改設定。這週到 Settings > Usage 看 Fable 那條有沒有被重置；需要長推理的分析，趁促銷期間交給 Fable 跑。"
+          },
+          "links": [
+            {
+              "label": "Anthropic：Claude Fable 5.2 and Mythos 5.2",
+              "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+            },
+            {
+              "label": "Claude 說明中心：What is the Ultra plan?",
+              "url": "https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan"
+            },
+            {
+              "label": "BuildMVPFast：Max 20x Is Now Ultra（第三方整理）",
+              "url": "https://www.buildmvpfast.com/blog/claude-max-plan-changes-ultra-5-hour-limit-2026"
+            }
+          ]
+        },
+        {
+          "tier": "headline",
+          "domain": "production",
+          "tags": [
+            "new",
+            "capability"
+          ],
+          "extended": false,
+          "title": "Logic Pro 13 上架：買斷版也拿到鼓組分軌",
+          "lead": "Apple 11/5 推出 Logic Pro 13。Stem Splitter 能把鼓再拆成大鼓、小鼓、Hi-hat 等分軌，瀏覽器也整個重做。買斷版免費更新，只有 AI 助理要訂 Creator Studio。",
+          "what": "11/5 上架 Mac App Store，買斷版與 Creator Studio 版同日更新。買斷版 199.99 美元，既有用戶免費更新；Creator Studio 每月 12.99 美元或每年 129 美元。\n\n主要改動：\n- Stem Splitter 能把鼓組拆成大鼓、小鼓、Hi-hat、Tom、銅鈸與其他打擊，各自一軌。\n- 瀏覽器整合 Loop、單發音色、Patch 與插件預設，會自動分析並標記你自己的音色庫，可以用一般描述搜尋。\n- 新增 Play Surface 演奏視窗，iPad 可透過 Sidecar 當觸控控制器。\n- 介面改成 Liquid Glass 設計。\n\nIntelligent Assistant（beta）只給 Creator Studio 訂戶。它需要 Apple 晶片與 macOS 27，目前只支援美式英文。",
+          "why": "上期留下一個問題：買斷版會不會拿到全部新功能。答案是只缺 AI 助理，鼓組分軌與新瀏覽器都有。\n\n上期的看深一點寫到，Pro Tools、Cubase 同週把分軌分離做成內建功能。Logic 這版往前一步，把鼓再拆細。",
+          "relation": "你 9/18 的結論是分軌先用 Logic 內建的 Stem Splitter，這版直接強化同一個功能。\n\n主堂的直播混音也跑 Logic。直播機更新前要先確認插件相容，最好不要在主日前一天更新。你的鍵盤音色走 MainStage，這次 MainStage 有沒有一起更新，還沒查到。",
+          "limits": "Logic 13 本身需要的最低 macOS 版本，這次讀到的資料沒寫。MainStage 的更新內容沒找到。\n\n鼓組拆軌的品質目前只有廠商說法與首波報導，沒有獨立比較。Apple Newsroom 這次沒有另發新聞稿，更新說明取自 MacRumors 轉載的 App Store 版本說明。",
+          "dates": {
+            "event": "2026-11-05",
+            "published": "2026-11-05",
+            "checked": "2026-11-12"
+          },
+          "verdict": {
+            "level": "try",
+            "practice": "先在家裡的 Mac 更新，拿一段有鼓的現場錄音跑鼓組拆軌，聽大鼓與 Hi-hat 軌的漏音。主堂直播機等主日結束、確認插件都能開再更新。"
+          },
+          "links": [
+            {
+              "label": "Production Expert：Logic Pro 13 Splits Drum Stems Into Kit Pieces",
+              "url": "https://www.production-expert.com/production-expert-1/logic-pro-13-splits-drum-stems-into-kit-pieces-and-rebuilds-the-browser"
+            },
+            {
+              "label": "MacRumors：Apple Creator Studio App Updates Rolling Out",
+              "url": "https://www.macrumors.com/2026/11/05/apples-creator-studio-updates-start-rolling-out/"
+            },
+            {
+              "label": "Apple Newsroom：Apple Creator Studio adds powerful new AI features（10/27）",
+              "url": "https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/"
+            }
+          ]
+        },
+        {
+          "tier": "main",
+          "domain": "pa",
+          "also": [
+            "worship"
+          ],
+          "tags": [
+            "new"
+          ],
+          "extended": false,
+          "title": "雪梨 CityAlight 教會加兩台 DiGiCo Quantum 225",
+          "lead": "CityAlight 所屬的 St Paul's Castle Hill 新增兩台 Quantum 225 與一台 4REA4。這批設備接上原有的 SD12 與 SD Rack。他們的理由是全場同一平台，方便志工訓練與共用場景檔。",
+          "what": "St Paul's 屬雪梨聖公會，每主日三堂，其中兩堂直播。CityAlight 是該堂的音樂事工。\n\n新增設備：兩台 DiGiCo Quantum 225 與一台 4REA4 系統處理器。新控台用光纖環路接上既有的 SD12 與 SD Rack，文章沒說舊設備有汰換。\n\n4REA4 負責橋接 MADI、Dante 與光纖網路，把訊號送到館內各區，支援最多 128 進 56 出。採購由當地樂器行 Turramurra Music 建議。",
+          "why": "教會選 DiGiCo 的公開案例不多，這篇寫明理由。\n\n他們要的是同一個平台好訓練、好操作，同一份 show file 能在前場、監聽與直播三個位置之間共用。這跟「單台規格最強」是不同的選型邏輯。",
+          "relation": "你 11/06 問過 Bethel 為何從 X32 直接跳 DiGiCo。11/11 你又拿一支控台排名影片，對照 DiGiCo 與 WING。這個案例的理由同樣是平台一致，而不是單台規格。\n\n你們現在是 WING、WING Rack 與 X32 三台 AES50 串接。同一個邏輯放到 Music Tribe 體系，意思是逐步收斂到 WING 家族、共用場景檔與訓練教材。",
+          "limits": "這是廠商與經銷商提供的案例稿，屬廠商自述。文章沒有出席人數、通道數、價格，也沒寫哪台控台放在哪個位置。\n\n志工規模只寫「大型志工團隊」，沒有人數。文章沒提 Waves 或 SoundGrid。",
+          "dates": {
+            "published": "2026-11-10",
+            "checked": "2026-11-12"
+          },
+          "links": [
+            {
+              "label": "FOH：Australian Church Raises the Bar with Two DiGiCo Quantum 225 Consoles",
+              "url": "https://fohonline.com/featured/australian-church-raises-the-bar-with-two-digico-quantum-225-consoles/"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "ai",
+          "tags": [
+            "new"
+          ],
+          "title": "Anthropic 啟動上市路演，每股 70 到 78 美元",
+          "lead": "Anthropic 11/10 開始路演，申請在 Nasdaq 掛牌，代號 ANT。預計發行 8.25 億股 A 股，其中約 8.01 億股由公司發行。",
+          "limits": "官方公告沒寫估值與定價日。承銷商另有 30 天內加購最多 1.24 億股的選擇權。10/29 那期已報 S-1 遞件，這是後續進展。",
+          "dates": {
+            "published": "2026-11-10",
+            "checked": "2026-11-12"
+          },
+          "links": [
+            {
+              "label": "Anthropic：Anthropic launches roadshow for proposed IPO",
+              "url": "https://www.anthropic.com/news/roadshow-launch"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "ai",
+          "tags": [
+            "access"
+          ],
+          "title": "Gemini 4 Carbon 開放，消費端只給 Ultra",
+          "lead": "Google 11/10 開放 Carbon 給付費 API 與 Google AI Ultra 訂戶。Ultra 訂戶可在 Gemini App、Antigravity 與搜尋 AI 模式使用。公告沒有列 Google AI Pro。",
+          "limits": "Google 自己說多數軟體與知識工作仍建議用 Argon，Carbon 留給多步驟的難題。API 價格 11/30 後漲一倍。你的 Gemini 是 AI Pro，明年續約評估時，要算進 Carbon 不在 Pro 內這點。",
+          "dates": {
+            "published": "2026-11-10",
+            "checked": "2026-11-12"
+          },
+          "links": [
+            {
+              "label": "Google Blog：Gemini 4 Carbon is now available",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "ai",
+          "also": [
+            "design"
+          ],
+          "tags": [
+            "new"
+          ],
+          "title": "Claude 新增 Sheets、Whiteboards 與 Data",
+          "lead": "11/10 Claude 推出可協作的試算表與白板，Dashboards 改名 Claude Data。Adobe、Atlassian 等合作廠商的 App 也能直接在 Claude 裡開啟操作。",
+          "limits": "官方文章沒寫哪些方案能用，也沒寫能否匯入匯出 xlsx 或 Google 試算表。自動連線（auto-connect）目前只開給 Team 與 Enterprise，屬 beta。",
+          "dates": {
+            "published": "2026-11-10",
+            "checked": "2026-11-12"
+          },
+          "links": [
+            {
+              "label": "Claude：More ways to work with Claude",
+              "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "plugin",
+          "tags": [
+            "access"
+          ],
+          "title": "Apogee 插件全數移到 Plugin Alliance，不再需要 iLok",
+          "lead": "Apogee 的九款插件改由 Plugin Alliance 販售，用 PA 的安裝管理程式授權。授權可啟用 3 台，介面可縮放。既有用戶會陸續收到 PA 兌換券。目前多款特價，例如 Clearmountain 8068 原價 149 美元、特價 49.99 美元。",
+          "access": "sale",
+          "limits": "MOD EQ 6 與 MOD Comp 不移轉，改送 PA 目錄裡的同類插件。Apogee 插件含在 PA 的 MEGA 套組，報導沒提 PA 訂閱是否包含。舊的 iLok 版本繼續可用。",
+          "dates": {
+            "published": "2026-11-07",
+            "checked": "2026-11-12"
+          },
+          "links": [
+            {
+              "label": "Production Expert：Apogee Plugins Move To Plugin Alliance",
+              "url": "https://www.production-expert.com/production-expert-1/apogee-plugins-move-to-plugin-alliance-drop-ilok-and-gain-resizable-interfaces"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "plugin",
+          "tags": [
+            "access"
+          ],
+          "title": "本週免費插件：1073 型 EQ、英式控台 EQ 等四款",
+          "lead": "noshige73 LITE 是 1073 型 EQ，永久免費。PSP ClassicQlite 是英式控台 EQ。Fuse Audio Amber Drive 是英式音箱模擬，Pulsar DigiTape 模擬早期數位磁帶。",
+          "access": "free",
+          "limits": "ClassicQlite 與 Amber Drive 的報導沒寫是否永久免費；Amber Drive 要註冊免費帳號。DigiTape 只看到標題，沒有讀內文。四款都不是 UA、PA、Waves 的產品。",
+          "dates": {
+            "published": "2026-11-10",
+            "checked": "2026-11-12"
+          },
+          "links": [
+            {
+              "label": "BPB：noshige73 LITE",
+              "url": "https://bedroomproducersblog.com/2026/11/10/noshigesound-noshige73-lite/"
+            },
+            {
+              "label": "gearnews：ZL Limiter, ClassicQlite, simpleTapeStop",
+              "url": "https://www.gearnews.com/zl-limiter-free-plugins/"
+            },
+            {
+              "label": "BPB：Fuse Audio Labs Amber Drive",
+              "url": "https://bedroomproducersblog.com/2026/11/10/fuse-audio-labs-amber-drive/"
+            },
+            {
+              "label": "Production Expert：Pulsar Audio DigiTape",
+              "url": "https://www.production-expert.com/production-expert-1/pulsar-audio-releases-digitape-a-free-early-digital-tape-plugin"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "plugin",
+          "tags": [
+            "new",
+            "access"
+          ],
+          "title": "UA Cooper Time Cube 推出原生版，限時折扣",
+          "lead": "11/11 UAD 原生版上市，重現 1971 年用水管做延遲的 Cooper Time Cube，適合用 Haas 效應把單聲道加寬。Thomann 標價 44 美元，報導寫折扣 53%。",
+          "access": "sale",
+          "limits": "原價與確切截止日沒寫，只有剩 19 天的倒數。報導沒提 Spark 訂閱是否內含。這款原本是 UAD-2 插件，原生版讓沒接 Apollo 的電腦也能用；你是否已有 UAD-2 版，這次沒核對。",
+          "dates": {
+            "published": "2026-11-11",
+            "checked": "2026-11-12"
+          },
+          "links": [
+            {
+              "label": "gearnews：Universal Audio Cooper Time Cube Now Native",
+              "url": "https://www.gearnews.com/universal-audio-cooper-time-cube-studio/"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "instrument",
+          "tags": [
+            "new"
+          ],
+          "title": "Fender Japan 再推 F 孔 Thinline Telecaster",
+          "lead": "日本限定系列，半空心赤楊木琴身，音孔做成字母 F 的形狀。單線圈三款、Wide Range 雙線圈三款，日幣 19.8 萬到 22 萬。",
+          "limits": "只在 Fender Japan 販售。報導 11/10 時，白色與黑色的單線圈款官網已售完。你在找 Telecaster，但這款是半空心、日本限定，買要靠代購，二手價可能更高。",
+          "dates": {
+            "published": "2026-11-10",
+            "checked": "2026-11-12"
+          },
+          "links": [
+            {
+              "label": "gearnews：Fender Japan F-Hole Telecaster Thinline is back",
+              "url": "https://www.gearnews.com/fender-japan-f-hole-telecaster-thinline-guitar/"
+            }
+          ]
+        }
+      ],
+      "tracking_updates": [
+        {
+          "track": "hx-stomp-used",
+          "text": "命中。FB 二手樂器社團 11/11 前後出現一筆個人賣家的 HX Stomp，掛牌 13,000，新北市，含 USB 2in1，無盒書，有使用痕跡。同一筆跨三個社團重貼。11/12 查核時沒有標售出，也沒有留言。掛牌價不是成交價，貼文沒寫能不能議價。這是 9/24 開始追蹤以來，第一筆低於 15,000 的個人掛牌。",
+          "links": []
+        }
+      ],
+      "corrections": []
+    },
     {
       "week": "2026-11-05",
       "schema": 2,

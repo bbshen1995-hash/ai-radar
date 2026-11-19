@@ -378,202 +378,247 @@
 <!-- ==================== 追蹤清單 ==================== -->
 <script type="application/json" id="tracking-data">
 {
-  "items": [
+ "items": [
+  {
+   "id": "claude-plan",
+   "name": "Claude 方案與額度變動",
+   "domain": "ai",
+   "trigger": "任何週額度、五小時額度、定價或方案公告",
+   "why": "9/14 起週額度加成縮小，影響訂閱與分工決策",
+   "stop_when": "不再訂閱 Claude",
+   "since": "2026-09-11",
+   "status": "已結案",
+   "last_checked": "2026-09-24",
+   "history": [
     {
-      "id": "claude-plan",
-      "name": "Claude 方案與額度變動",
-      "domain": "ai",
-      "trigger": "任何週額度、五小時額度、定價或方案公告",
-      "why": "9/14 起週額度加成縮小，影響訂閱與分工決策",
-      "stop_when": "不再訂閱 Claude",
-      "since": "2026-09-11",
-      "status": "已結案",
-      "last_checked": "2026-09-24",
-      "history": [
-        {
-          "date": "2026-09-24",
-          "text": "併回例行搜尋。這一項本來就在AI 領域的「方案與額度」範圍內，有新消息應由例行搜尋收，不另外追蹤。"
-        },
-        {
-          "date": "2026-09-24",
-          "text": "觸發條件成立。9/22 起提高 Pro、Max、Team 與按席次計費企業版的五小時額度，並給訂閱用戶一次可保存的額度重置。官方沒有寫調幅；二手報導寫加 20%。週額度沒有調整的公告。詳見本期頭條。"
-        },
-        {
-          "date": "2026-09-14",
-          "text": "9/14 起，Claude Code 的週額度由暫時加成 50% 改為永久加成 25%，五小時上限不變。對原本享有加成的付費用戶，週額度實際少約 17%。"
-        }
-      ]
+     "date": "2026-09-24",
+     "text": "併回例行搜尋。這一項本來就在AI 領域的「方案與額度」範圍內，有新消息應由例行搜尋收，不另外追蹤。"
     },
     {
-      "id": "codex-plan",
-      "name": "Codex 與 ChatGPT 方案變動",
-      "domain": "ai",
-      "trigger": "任何額度、定價或方案公告",
-      "why": "雙訂閱比較的基準",
-      "stop_when": "不再訂閱 ChatGPT",
-      "since": "2026-09-11",
-      "status": "已結案",
-      "last_checked": "2026-09-24",
-      "history": [
-        {
-          "date": "2026-09-24",
-          "text": "併回例行搜尋。這一項本來就在AI 領域的「方案與額度」範圍內，有新消息應由例行搜尋收，不另外追蹤。"
-        },
-        {
-          "date": "2026-09-24",
-          "text": "觸發條件成立。9/22 GPT-6 Sol 與 Luna 對 Plus 以上方案在 Codex 推出，公告說額度提高但沒給數字；Plus、Pro、Business 各得一次保存型重置。詳見本期主文。"
-        }
-      ]
+     "date": "2026-09-24",
+     "text": "觸發條件成立。9/22 起提高 Pro、Max、Team 與按席次計費企業版的五小時額度，並給訂閱用戶一次可保存的額度重置。官方沒有寫調幅；二手報導寫加 20%。週額度沒有調整的公告。詳見本期頭條。"
     },
     {
-      "id": "wing-firmware",
-      "name": "WING 韌體大版本",
-      "domain": "pa",
-      "trigger": "新增功能或改動工作流的版本；純錯誤修正不報，除非影響現場穩定",
-      "why": "教會主系統",
-      "stop_when": "教會換控台",
-      "since": "2026-09-11",
-      "status": "已結案",
-      "last_checked": "2026-09-24",
-      "history": [
-        {
-          "date": "2026-09-24",
-          "text": "併回例行搜尋。這一項本來就在PA 領域的 WING 韌體與韌體更新紀錄步驟範圍內，有新消息應由例行搜尋收，不另外追蹤。"
-        }
-      ]
-    },
-    {
-      "id": "soundgrid-license",
-      "name": "Waves SoundGrid 授權模式",
-      "domain": "pa",
-      "trigger": "授權、訂閱或價格變動",
-      "why": "控台擴充路徑的成本前提",
-      "stop_when": "決定不走 SoundGrid",
-      "since": "2026-09-11",
-      "status": "已結案",
-      "last_checked": "2026-09-24",
-      "history": [
-        {
-          "date": "2026-09-24",
-          "text": "併回例行搜尋。這一項本來就在PA 領域的 Waves SoundGrid 授權模式範圍內，有新消息應由例行搜尋收，不另外追蹤。"
-        }
-      ]
-    },
-    {
-      "id": "soundid-sale",
-      "name": "SoundID Reference 促銷",
-      "domain": "pa",
-      "trigger": "喇叭校正版大幅降價",
-      "why": "家用監聽校正的待購項",
-      "stop_when": "購入或放棄",
-      "since": "2026-09-11",
-      "status": "已結案",
-      "last_checked": "2026-09-24",
-      "history": [
-        {
-          "date": "2026-09-24",
-          "text": "併回例行搜尋。這一項本來就在PA 領域的 Sonarworks SoundID 與限時折扣範圍內，有新消息應由例行搜尋收，不另外追蹤。"
-        },
-        {
-          "date": "2026-09-14",
-          "text": "觸發條件成立。秋季特價 9/7 至 9/22，喇叭加耳機版 179 美元（原價 249），Apollo 監聽校正外掛 50 美元（原價 79）。詳見本期短訊。"
-        }
-      ]
-    },
-    {
-      "id": "hx-stomp-tw",
-      "name": "HX Stomp 台灣售價與後繼機",
-      "domain": "instrument",
-      "trigger": "公司貨調價，或 Line 6 公告後繼機種",
-      "why": "小盤升級評估",
-      "stop_when": "購入或改變方案",
-      "since": "2026-09-11",
-      "status": "已結案",
-      "last_checked": "2026-09-24",
-      "history": [
-        {
-          "date": "2026-09-24",
-          "text": "依你 9/24 指示停止追蹤。改追 HX Stomp 二手掛牌。"
-        }
-      ]
-    },
-    {
-      "id": "tigerair-2027-summer",
-      "name": "台灣虎航 2027 夏季班表開賣",
-      "domain": "",
-      "trigger": "開賣公告或開放訂位，預估 2026 年 11 至 12 月",
-      "why": "2027 年 6 月北海道行程",
-      "stop_when": "機票訂妥",
-      "since": "2026-09-11",
-      "status": "已結案",
-      "last_checked": "2026-09-24",
-      "history": [
-        {
-          "date": "2026-09-24",
-          "text": "依你 9/24 指示停止追蹤。"
-        }
-      ]
-    },
-    {
-      "id": "hx-stomp-used",
-      "name": "HX Stomp 二手掛牌",
-      "domain": "instrument",
-      "trigger": "台灣個人賣家掛牌價 NT$15,000 以下",
-      "why": "小盤升級走二手，HX Stomp 排在第一順位",
-      "stop_when": "購入或改變方案",
-      "since": "2026-09-24",
-      "status": "已命中",
-      "last_checked": "2026-11-12",
-      "history": [
-        {
-          "date": "2026-11-12",
-          "text": "命中。FB 二手樂器社團 11/11 前後出現個人賣家 HX Stomp，掛牌 13,000，新北市，含 USB 2in1、無盒書、有使用痕跡，跨三個社團重貼。11/12 查核時未標售出。"
-        },
-        {
-          "date": "2026-09-24",
-          "text": "依你指示，觸發價由 16,000 改為 15,000，約是公司貨新品 23,500 的六成四。"
-        },
-        {
-          "date": "2026-09-24",
-          "text": "開始追蹤，基準如下。露天有一筆九成新掛 18,500（標題寫 17,900）。旋轉拍賣目前沒有掛牌，8/31 曾有一筆 14,500。PTT 吉他板沒有。Reverb 二手估值 362 到 555 美元，寄台運費約 155 到 173 美元，未含關稅。公司貨新品多數店家 23,500。觸發價 16,000 約是新品的六成八，是預設值，可再調。"
-        }
-      ]
-    },
-    {
-      "id": "hx-one-used",
-      "name": "HX One 二手掛牌",
-      "domain": "instrument",
-      "trigger": "台灣出現任何個人賣家掛牌",
-      "why": "主盤擴充走二手；台灣二手幾乎沒有流通，出現就值得看",
-      "stop_when": "購入或改變方案",
-      "since": "2026-09-24",
-      "status": "等待中",
-      "last_checked": "2026-11-12",
-      "history": [
-        {
-          "date": "2026-09-24",
-          "text": "開始追蹤，基準如下。旋轉拍賣 0 筆，露天只有一筆代購，PTT 吉他板沒有。Reverb 二手估值 163 到 252 美元，寄台運費約 173 美元，未含關稅。台灣新品售價這次沒查。"
-        }
-      ]
-    },
-    {
-      "id": "reddit-access",
-      "name": "Claude 能否讀 Reddit（Anthropic 政策與 Reddit 合作）",
-      "domain": "ai",
-      "trigger": "任一成立即命中：Anthropic 與 Reddit 宣布資料授權或合作；Reddit 對 Anthropic 的訴訟和解、撤告或判決；Anthropic 公告 Claude 工具開放 Reddit；或每期的網域探測不再回報 reddit.com 無法存取",
-      "why": "社群搜尋的 Reddit 目前只到 Google 摘要層，留言讀不到。解封後，Reddit 可以改回直接讀原文",
-      "stop_when": "Claude 可直接讀 Reddit，或不再需要 Reddit 資料",
-      "since": "2026-10-07",
-      "status": "等待中",
-      "last_checked": "2026-11-12",
-      "history": [
-        {
-          "date": "2026-10-07",
-          "text": "開始追蹤，基準如下。Claude in Chrome 開 www 與 old 兩種網址、內建瀏覽器、WebFetch，都回報安全限制；WebSearch 限定 reddit.com 回 400，訊息是網域無法存取。Reddit 2025-06 起訴 Anthropic，至今查不到和解消息。"
-        }
-      ]
+     "date": "2026-09-14",
+     "text": "9/14 起，Claude Code 的週額度由暫時加成 50% 改為永久加成 25%，五小時上限不變。對原本享有加成的付費用戶，週額度實際少約 17%。"
     }
-  ]
+   ]
+  },
+  {
+   "id": "codex-plan",
+   "name": "Codex 與 ChatGPT 方案變動",
+   "domain": "ai",
+   "trigger": "任何額度、定價或方案公告",
+   "why": "雙訂閱比較的基準",
+   "stop_when": "不再訂閱 ChatGPT",
+   "since": "2026-09-11",
+   "status": "已結案",
+   "last_checked": "2026-09-24",
+   "history": [
+    {
+     "date": "2026-09-24",
+     "text": "併回例行搜尋。這一項本來就在AI 領域的「方案與額度」範圍內，有新消息應由例行搜尋收，不另外追蹤。"
+    },
+    {
+     "date": "2026-09-24",
+     "text": "觸發條件成立。9/22 GPT-6 Sol 與 Luna 對 Plus 以上方案在 Codex 推出，公告說額度提高但沒給數字；Plus、Pro、Business 各得一次保存型重置。詳見本期主文。"
+    }
+   ]
+  },
+  {
+   "id": "wing-firmware",
+   "name": "WING 韌體大版本",
+   "domain": "pa",
+   "trigger": "新增功能或改動工作流的版本；純錯誤修正不報，除非影響現場穩定",
+   "why": "教會主系統",
+   "stop_when": "教會換控台",
+   "since": "2026-09-11",
+   "status": "已結案",
+   "last_checked": "2026-09-24",
+   "history": [
+    {
+     "date": "2026-09-24",
+     "text": "併回例行搜尋。這一項本來就在PA 領域的 WING 韌體與韌體更新紀錄步驟範圍內，有新消息應由例行搜尋收，不另外追蹤。"
+    }
+   ]
+  },
+  {
+   "id": "soundgrid-license",
+   "name": "Waves SoundGrid 授權模式",
+   "domain": "pa",
+   "trigger": "授權、訂閱或價格變動",
+   "why": "控台擴充路徑的成本前提",
+   "stop_when": "決定不走 SoundGrid",
+   "since": "2026-09-11",
+   "status": "已結案",
+   "last_checked": "2026-09-24",
+   "history": [
+    {
+     "date": "2026-09-24",
+     "text": "併回例行搜尋。這一項本來就在PA 領域的 Waves SoundGrid 授權模式範圍內，有新消息應由例行搜尋收，不另外追蹤。"
+    }
+   ]
+  },
+  {
+   "id": "soundid-sale",
+   "name": "SoundID Reference 促銷",
+   "domain": "pa",
+   "trigger": "喇叭校正版大幅降價",
+   "why": "家用監聽校正的待購項",
+   "stop_when": "購入或放棄",
+   "since": "2026-09-11",
+   "status": "已結案",
+   "last_checked": "2026-09-24",
+   "history": [
+    {
+     "date": "2026-09-24",
+     "text": "併回例行搜尋。這一項本來就在PA 領域的 Sonarworks SoundID 與限時折扣範圍內，有新消息應由例行搜尋收，不另外追蹤。"
+    },
+    {
+     "date": "2026-09-14",
+     "text": "觸發條件成立。秋季特價 9/7 至 9/22，喇叭加耳機版 179 美元（原價 249），Apollo 監聽校正外掛 50 美元（原價 79）。詳見本期短訊。"
+    }
+   ]
+  },
+  {
+   "id": "hx-stomp-tw",
+   "name": "HX Stomp 台灣售價與後繼機",
+   "domain": "instrument",
+   "trigger": "公司貨調價，或 Line 6 公告後繼機種",
+   "why": "小盤升級評估",
+   "stop_when": "購入或改變方案",
+   "since": "2026-09-11",
+   "status": "已結案",
+   "last_checked": "2026-09-24",
+   "history": [
+    {
+     "date": "2026-09-24",
+     "text": "依你 9/24 指示停止追蹤。改追 HX Stomp 二手掛牌。"
+    }
+   ]
+  },
+  {
+   "id": "tigerair-2027-summer",
+   "name": "台灣虎航 2027 夏季班表開賣",
+   "domain": "",
+   "trigger": "開賣公告或開放訂位，預估 2026 年 11 至 12 月",
+   "why": "2027 年 6 月北海道行程",
+   "stop_when": "機票訂妥",
+   "since": "2026-09-11",
+   "status": "已結案",
+   "last_checked": "2026-09-24",
+   "history": [
+    {
+     "date": "2026-09-24",
+     "text": "依你 9/24 指示停止追蹤。"
+    }
+   ]
+  },
+  {
+   "id": "hx-stomp-used",
+   "name": "HX Stomp 二手掛牌",
+   "domain": "instrument",
+   "trigger": "台灣個人賣家掛牌價 NT$15,000 以下；Reverb 或 Thomann 寄台灣的到手價（含運費與 5% 營業稅）NT$15,000 以下",
+   "why": "小盤升級走二手，HX Stomp 排在第一順位",
+   "stop_when": "購入或改變方案",
+   "since": "2026-09-24",
+   "status": "已命中",
+   "last_checked": "2026-11-19",
+   "history": [
+    {
+     "date": "2026-11-19",
+     "text": "Thomann 黑五特價 419.33 歐元（上週 503.36），到 11/30，到手下限約 18,621，頁面沒有 B-Stock。Reverb 寄得到台灣最低仍是美國 479 加運費 48 美元，到手下限約 18,272（臺銀即期 33.02），接受出價，要殺到標價八成才進門檻，已有 3 人出價未成交。上期命中的 13,000 那筆，三個社團搜尋都不再出現，狀態未確認。FB 新出現 HX Stomp 組合 18,000 不拆賣、台北清單單項 16,000，露天二手 18,500，都不算命中。"
+    },
+    {
+     "date": "2026-11-12",
+     "text": "加入 Thomann 台灣站。全新 503.36 歐元，運費 70 歐元，到手下限約 22,117；B-Stock 從 17,134 起，到手下限約 20,691。沒有劃線特價。"
+    },
+    {
+     "date": "2026-11-12",
+     "text": "Reverb 改列購買管道，開始翻實際掛牌。二手本體 46 筆，寄得到台灣 5 筆，最低是美國賣家 479 美元加寄台運費 48 美元，到手價下限約 18,225（臺銀即期 32.935、營業稅 5%，關稅未計）。全站最低 395 美元，只寄美國本土。台灣在地賣家 0 筆。"
+    },
+    {
+     "date": "2026-11-12",
+     "text": "命中。FB 二手樂器社團 11/11 前後出現個人賣家 HX Stomp，掛牌 13,000，新北市，含 USB 2in1、無盒書、有使用痕跡，跨三個社團重貼。11/12 查核時未標售出。"
+    },
+    {
+     "date": "2026-09-24",
+     "text": "依你指示，觸發價由 16,000 改為 15,000，約是公司貨新品 23,500 的六成四。"
+    },
+    {
+     "date": "2026-09-24",
+     "text": "開始追蹤，基準如下。露天有一筆九成新掛 18,500（標題寫 17,900）。旋轉拍賣目前沒有掛牌，8/31 曾有一筆 14,500。PTT 吉他板沒有。Reverb 二手估值 362 到 555 美元，寄台運費約 155 到 173 美元，未含關稅。公司貨新品多數店家 23,500。觸發價 16,000 約是新品的六成八，是預設值，可再調。"
+    }
+   ]
+  },
+  {
+   "id": "hx-one-used",
+   "name": "HX One 二手掛牌",
+   "domain": "instrument",
+   "trigger": "台灣出現任何個人賣家掛牌；Reverb 或 Thomann 寄台灣的到手價 NT$8,000 以下",
+   "why": "主盤擴充走二手；台灣二手幾乎沒有流通，出現就值得看",
+   "stop_when": "購入或改變方案",
+   "since": "2026-09-24",
+   "status": "等待中",
+   "last_checked": "2026-11-19",
+   "history": [
+    {
+     "date": "2026-11-19",
+     "text": "Reverb 二手 27 筆，寄得到台灣 4 筆，最低是英國賣家 220.51 美元加運費 20.67 美元，到手下限約 8,362，接受出價，殺到標價九五成就進門檻。Thomann 全新到手下限約 10,627、B-Stock 約 9,987。台灣個人賣家 0 筆。"
+    },
+    {
+     "date": "2026-11-12",
+     "text": "Reverb 與 Thomann 門檻定為到手價 8,000。台灣大概率沒有公司貨，基準改用全新進口到手價約一萬：Thomann 全新 209.24 歐元加運費 70 歐元，到手下限約 10,772。"
+    },
+    {
+     "date": "2026-11-12",
+     "text": "Reverb 改列購買管道。二手 33 筆，寄得到台灣 3 筆，最低是加拿大賣家 187.61 美元加運費 73.57 美元，到手價下限約 9,032（關稅未計）。Reverb 每期都有掛牌，門檻待定前不判命中。"
+    },
+    {
+     "date": "2026-09-24",
+     "text": "開始追蹤，基準如下。旋轉拍賣 0 筆，露天只有一筆代購，PTT 吉他板沒有。Reverb 二手估值 163 到 252 美元，寄台運費約 173 美元，未含關稅。台灣新品售價這次沒查。"
+    }
+   ]
+  },
+  {
+   "id": "reddit-access",
+   "name": "Claude 能否讀 Reddit（Anthropic 政策與 Reddit 合作）",
+   "domain": "ai",
+   "trigger": "任一成立即命中：Anthropic 與 Reddit 宣布資料授權或合作；Reddit 對 Anthropic 的訴訟和解、撤告或判決；Anthropic 公告 Claude 工具開放 Reddit；或每期的網域探測不再回報 reddit.com 無法存取",
+   "why": "社群搜尋的 Reddit 目前只到 Google 摘要層，留言讀不到。解封後，Reddit 可以改回直接讀原文",
+   "stop_when": "Claude 可直接讀 Reddit，或不再需要 Reddit 資料",
+   "since": "2026-10-07",
+   "status": "等待中",
+   "last_checked": "2026-11-19",
+   "history": [
+    {
+     "date": "2026-10-07",
+     "text": "開始追蹤，基準如下。Claude in Chrome 開 www 與 old 兩種網址、內建瀏覽器、WebFetch，都回報安全限制；WebSearch 限定 reddit.com 回 400，訊息是網域無法存取。Reddit 2025-06 起訴 Anthropic，至今查不到和解消息。"
+    }
+   ]
+  },
+  {
+   "id": "dn4816o-price",
+   "name": "Midas DN4816-O 價格",
+   "domain": "pa",
+   "trigger": "任一管道到手價（含運費與 5% 營業稅）NT$12,900 以下",
+   "why": "教會 IEM 脫離 X-32 的輸出盒，預算上限 16,500（通伯）",
+   "stop_when": "購入或改變方案",
+   "since": "2026-11-12",
+   "status": "等待中",
+   "last_checked": "2026-11-19",
+   "history": [
+    {
+     "date": "2026-11-19",
+     "text": "Thomann 仍 279.83 歐元，參考匯率下修，到手下限約 13,313。Reverb 第一筆二手（美國、275 美元）只寄美國本土；全新寄台最低到手約 20,072。通伯 DN48 系列掛牌 16,500 到 17,500（劃線 18,500），沒變。"
+    },
+    {
+     "date": "2026-11-12",
+     "text": "開始追蹤。Thomann 台灣站全新 279.83 歐元，運費 70 歐元，到手下限約 13,495（關稅未計），有現貨、三年保固，沒有劃線特價。通伯掛牌 16,500（10-08）。Reverb 只有 3 筆全新，沒有二手。教會要統編發票，海外管道只有外國發票加海關稅單。"
+    }
+   ]
+  }
+ ]
 }
 </script>
 
@@ -581,6 +626,174 @@
 <script type="application/json" id="weekly-reports">
 {
   "reports": [
+    {
+      "week": "2026-11-19",
+      "schema": 2,
+      "range": {
+        "from": "2026-11-11",
+        "to": "2026-11-19"
+      },
+      "items": [
+        {
+          "tier": "headline",
+          "domain": "ai",
+          "tags": ["new"],
+          "extended": false,
+          "title": "OpenAI 推出 GPT-6.2 Astra 與 Sol",
+          "lead": "OpenAI 11/17 推出兩款新模型：Astra 主打高難度專業工作，Sol 負責日常。官方宣稱 Astra 在多步驟代理測驗勝過 Claude Fable 5.2，成本只要約 5%。",
+          "what": "可用範圍：即日起 Plus、Pro、Enterprise、Edu 都能在 ChatGPT 與 Codex 使用。公告列的方案沒有 Free 與 Go。\n\nAPI 價格以每百萬 token 計。Astra 輸入 8 美元、快取輸入 0.40 美元、輸出 40 美元，比 GPT-6 Astra 便宜兩成。Sol 沿用 6.1 的價格，輸入 2 美元、輸出 10 美元。\n\n官方數字來自 Agents' Last Exam 多步驟專業工作測驗。Astra 比 GPT-6 Astra 高 5.2 分，成本不到三分之一。對 Claude Fable 5.2 則高 5.5 分，成本約 5%。",
+          "why": "11 月三家輪流換模型。Fable 5.2 在 11/9，Gemini 4 Hydrogen 在 11/12；GPT-6.2 在 11/17，Gemini 4 Neon 在 11/18。\n\nAstra 的 API 單價跟 Fable 5.2 一樣，都是輸入 8、輸出 40 美元。所以「成本 5%」講的是完成同一份工作用掉的 token 少很多，不是單價便宜。這個數字由 OpenAI 自己量。",
+          "relation": "你的 Codex 在 11/04 降回免費方案，公告列的可用方案不含 Free，所以你現在用不到。\n\n你的主力仍是 Claude Pro。這則的用處是更新「哪家領先」的印象，不是換工具的理由。退休會分享 AI 用法時，若要比三家，可以用這週的時間點當例子：三家在十天內輪流領先。",
+          "limits": "所有跑分與成本比較都是 OpenAI 自述，測驗也是它選的；「成本 5%」的計算條件，公告正文沒寫清楚。\n\n免費方案的 Codex 現在跑哪個模型，我沒有查。11/17 當天搜尋引擎還找不到上線報導，本則只靠 OpenAI 官方頁。",
+          "dates": { "event": "2026-11-17", "published": "2026-11-17", "checked": "2026-11-19" },
+          "verdict": { "level": "skip", "practice": "不用動作。1 月 Gemini 到期要重比三家時，再把 GPT-6.2 放進比較表。" },
+          "links": [
+            { "label": "OpenAI：隆重介紹 GPT-6.2 Astra 與 Sol", "url": "https://openai.com/zh-Hant/index/introducing-gpt-6-2-astra-sol/" }
+          ]
+        },
+        {
+          "tier": "headline",
+          "domain": "instrument",
+          "tags": ["capability", "access"],
+          "extended": false,
+          "title": "TONEX 參數化模型上線，TONEX One 要等明年第一季",
+          "lead": "IK 11/17 推出 TONEX 2.3，11 個參數化音色模型免費開放，旋鈕轉了音色會跟著變。現在只有軟體與 TONEX Board 能用，TONEX One 排在 2027 年第一季、Pedal 之後。",
+          "what": "現在能用的是 TONEX 2.3 Player 外掛與 TONEX Board 硬體。外掛包含免費的 TONEX 2 CS，裝新版就有。首批 11 個模型免費，10 個音箱、1 個效果器，由 IK 與合作的音色廠製作。\n\n後續：商業合集 12 月起陸續推出。其他硬體 2027 年第一季開始支援，順序是 TONEX Pedal，再來是 TONEX ONE、ONE+。使用者自己做參數化模型，排在 2027 上半年的 TONEX Modeler。",
+          "why": "11/05 那期報的是技術宣布，這週是實際上線。硬體時程也從宣布時的「2027 上半年」收斂成「第一季」。\n\n傳統的 TONEX 模型只擷取一組旋鈕位置，換一個 Gain 就要換一個檔。參數化模型把旋鈕的反應一起擷取，一個檔就能調。",
+          "relation": "你的音色核心是兩顆 TONEX One，硬體支援要排在 Pedal 之後，最快明年第一季。\n\n現在能做的是在電腦上裝免費的 TONEX 2 CS，先聽這 11 個模型，判斷值不值得等。你先前評估 TONEX Board 不進 2026 至 2027 的窗口；這次 Board 先拿到功能，只差幾個月，不足以改變那個判斷。",
+          "limits": "時程都是 IK 自述，TONEX One 的確切月份沒寫。One 的處理能力能不能完整跑參數化模型、會不會有功能縮減，公告沒說。\n\n付費合集的價格還沒公布。TONEX 2 CS 的系統需求我沒查。",
+          "dates": { "event": "2026-11-17", "published": "2026-11-17", "checked": "2026-11-19" },
+          "verdict": { "level": "try", "practice": "在電腦裝 TONEX 2.3（CS 版免費），挑一個你常用的音箱型模型，轉 Gain 與 Treble 聽反應，再決定要不要等 One 的更新。" },
+          "links": [
+            { "label": "IK Multimedia：TONEX Parametric Tone Model Technology Now Available", "url": "https://ikmultimedia.com/blogs/news/tonex-parametric-tone-model-technology-now-available" },
+            { "label": "IK Multimedia：TONEX Parametric 產品頁", "url": "https://ikmultimedia.com/products/tonex-parametric" }
+          ]
+        },
+        {
+          "tier": "main",
+          "domain": "instrument",
+          "tags": ["evidence"],
+          "extended": false,
+          "title": "Line 6 警告別在 HX Stomp 刷非官方 NAM 韌體",
+          "lead": "第三方改版韌體讓 HX Stomp、Helix、POD Go 能跑開源的 NAM A2 音箱模型。Line 6 母公司 Yamaha 的主管在 Facebook 發文警告，風險包括保固失效、之後的官方更新不相容。",
+          "what": "Guitar World 11/16 報導，過去幾個月有不具名的第三方發布改版 HX 韌體。刷了之後，這幾台能載入 NAM A2 模型。NAM 是 Neural Amp Modeler，一種開源的音箱擷取格式。\n\nLine 6 方面發文的是 Yamaha 的資深主管，提醒裝非官方韌體前要考慮風險。報導列出的風險有：保固可能失效、跟未來官方更新不相容、客服無法協助、改版作者未必能修問題。",
+          "why": "HX 系列最後一次官方韌體是 3.80，2024 年 11 月發布，到現在快兩年沒更新。Fender Tone Master Pro 已確定支援 NAM A2（11/05 那期短訊），使用者等不到官方，才會去刷改版。\n\n報導轉述 Line 6 方面說完整支援「在路上」，但沒有給時程。",
+          "relation": "你打算入二手 HX Stomp。二手機有可能被前手刷過改版韌體，看貨時這一項要問。\n\n具體做法是請賣家用官方的 HX Edit 連線，看版本號是不是官方清單上的版本，目前最新是 3.80。二手保固本來就難主張，真正的風險是之後官方出新韌體時更新不上去。",
+          "limits": "原始聲明是 Facebook 上的圖片，我沒讀到原文，內容來自 Guitar World 與 gearnews 的轉述。改版韌體的作者、版本號、怎麼從外觀或版本辨識，報導都沒寫。\n\n官方支援 NAM 的時程，目前沒有任何公開資訊。",
+          "dates": { "event": "2026-11-16", "published": "2026-11-16", "checked": "2026-11-19" },
+          "verdict": { "level": "passive", "practice": "買二手 HX Stomp 時，請賣家用 HX Edit 連線截圖版本號；不是官方版本就問清楚，或要求先刷回官方韌體。" },
+          "links": [
+            { "label": "Guitar World：Line 6 warns guitarists against hacking its amp modelers", "url": "https://www.guitarworld.com/gear/amp-modeler-pedals/line-6-hx-nam-a2-hack-warning" },
+            { "label": "gearnews：Guitar Journal（Line 6's NAM warning）", "url": "https://www.gearnews.com/guitar-journal-bad-unleash-v-3/" }
+          ]
+        },
+        {
+          "tier": "main",
+          "domain": "ai",
+          "tags": ["new", "access"],
+          "extended": false,
+          "title": "Gemini 4 Hydrogen 與 Neon 上線，Pro 方案都能用",
+          "lead": "Google 11/12 推出主打速度的 Hydrogen，11/18 再推居中的 Neon。Pro 訂閱在 Gemini App 與 Antigravity 都能選 Neon；免費版只會在自動選模型時用到 Hydrogen。",
+          "what": "分工：Carbon 處理最難的長程工作，Hydrogen 負責快速執行，Neon 介於兩者之間。在 Antigravity 裡，Neon 可以當指揮，同時派多個 Hydrogen 子代理。\n\nAPI 價格每百萬 token：Hydrogen 輸入 1.5 美元、輸出 7.5 美元；Neon 輸入 3 美元、輸出 15 美元。兩款都是 100 萬 token 上下文。\n\nHydrogen 同時接進 Google 搜尋，全球推出。消費者版 Google 試算表的 Gemini 先開給 AI Pro 與 Ultra。",
+          "why": "上期報的 Gemini 4 Carbon，消費端只給 Ultra。這兩款補上了 Pro 用得到的檔次，所以 Pro 方案這週拿到的模型實際上變了。",
+          "relation": "你的 Gemini 是家庭方案的 AI Pro，明年 1 月中到期，正在評估續約。你 10/21 的結論是 Gemini 的特有價值在文內算術與矛盾稽核。\n\nNeon 開放給 Pro，等於續約後拿到的模型跟你測 Argon 時不同。要不要續，可以把那組稽核題在 Neon 重跑一次再定。",
+          "limits": "效能說法全是 Google 自述。Neon 在 App 裡的用量上限沒寫，台灣是否同步開放也沒寫。\n\nHydrogen 的發表文把 Carbon 與 Argon 並列為前沿模型，Neon 跟 Argon 是什麼關係，沒有說明。",
+          "dates": { "event": "2026-11-18", "published": "2026-11-18", "checked": "2026-11-19" },
+          "verdict": { "level": "try", "practice": "1 月續約前，把你給 Argon 的算術與矛盾稽核題在 Neon 跑一次，比對錯誤數再決定。" },
+          "links": [
+            { "label": "Google：Introducing Gemini 4 Neon", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" },
+            { "label": "Google：Introducing Gemini 4 Hydrogen", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" }
+          ]
+        },
+        {
+          "tier": "main",
+          "domain": "production",
+          "also": ["pa"],
+          "tags": ["new"],
+          "extended": false,
+          "title": "Audient iD 第三代開放預購，加 DSP 與房間校正",
+          "lead": "Audient 桌上型介面換代，四款都內建 DSP 效果、RoomTune 監聽校正與自動增益，目前預購中。新 iD1 取代 iD4，新 iD2 取代 iD14。",
+          "what": "四款：iD1（2 進 2 出）、iD2（10 進 6 出，可接 ADAT 擴充）、iD2+（10 進 14 出）、iD4+（20 進 24 出）。iD2+ 與 iD4+ 多了監聽控制硬體，附 RM1 量測麥克風。\n\n共同功能：RoomTune 監聽校正、前級染色的 Analogue Tone Suite、機內壓縮與 EQ 與殘響、Smartgain 自動增益，錄音規格 32-bit／192 kHz。\n\ngearnews 引用的 Thomann 價格：iD1 199 歐元、iD2 269 歐元、iD2+ 379 歐元、iD4+ 629 歐元。",
+          "why": "這是繼 10 月 UA Volt 第二代與 Volt Max 之後，同一季第二個入門介面大廠換代。兩家方向一樣：把 DSP 效果、前級染色、自動增益放進機器裡。\n\n入門介面的比較重點，因此從轉換規格移到「機內處理好不好用、附贈什麼軟體」。",
+          "relation": "你 11/15 到 11/16 已經比過手上的 Apollo 與新 Volt、新 iD，也問過推薦給別人時怎麼權衡附贈軟體與前級規格。這則補的是上市狀態：目前只能預購。\n\n新 iD2 取代的就是 iD14 這一級；若哪天要替換或推薦這一級，新舊兩代的規格差可以直接對照。",
+          "limits": "價格是 gearnews 文章撰寫時轉述的 Thomann 價，我沒有逐頁讀 Thomann 商品頁。台灣代理價與到貨日沒查到。\n\n功能與音色全是廠商自述，量測要等出貨後的評測。",
+          "dates": { "event": "2026-11-12", "published": "2026-11-13", "checked": "2026-11-19" },
+          "verdict": { "level": "skip", "practice": "你手上的介面夠用。推薦給別人時，等出貨後有量測評測再定。" },
+          "links": [
+            { "label": "gearnews：Audient iD Desktop Range", "url": "https://www.gearnews.com/audient-id-desktop-range-studio/" },
+            { "label": "Production Expert：Audient iD MKIII First Look", "url": "https://www.production-expert.com/production-expert-1/audient-id-mkiii-first-look-2026-roomtune-and-smart-gain" }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "ai",
+          "tags": ["new"],
+          "title": "Anthropic 上市定價每股 83 美元，11/19 掛牌",
+          "lead": "Anthropic 11/18 公告以每股 83 美元發行 9.8 億股，高於上期報的路演區間 70 到 78 美元。代號 ANT，11/19 在 Nasdaq 開始交易，11/20 交割。",
+          "limits": "公告沒寫估值與募資總額。依股數換算，Anthropic 自己賣出的部分約 794 億美元，未扣承銷費。公告內文沒有提到 Claude 產品或方案。",
+          "dates": { "event": "2026-11-18", "published": "2026-11-18", "checked": "2026-11-19" },
+          "links": [
+            { "label": "Anthropic：Anthropic prices initial public offering", "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering" }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "ai",
+          "tags": ["new"],
+          "title": "Claude Meetings 測試版：只給 Team 與企業版",
+          "lead": "Claude 可以加入 Google Meet 會議，聽完回答問題、寫筆記與待辦，也能當場做文件或白板。目前只開給 Team 與 Enterprise，Pro 用不到。",
+          "limits": "只存逐字稿、摘要與畫面描述，不存音訊。支援哪些語言、有沒有分語者，公告沒寫；Zoom 等其他平台「即將推出」。",
+          "dates": { "event": "2026-11-12", "published": "2026-11-12", "checked": "2026-11-19" },
+          "links": [
+            { "label": "Claude：Introducing Claude Meetings", "url": "https://claude.com/resources/articles/claude-meetings" }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "plugin",
+          "tags": ["access"],
+          "title": "Waves 黑五免費插件：11/27 登入帳號領取",
+          "lead": "Waves 今年黑五照例送一款免費插件，11/27 揭曉，要當天登入 Waves.com 到領取頁加進帳號。名額有限，活動到 11/30。",
+          "access": "claim",
+          "limits": "插件名稱還沒公布，只有一張旋鈕預告圖。現在可以先登記提醒。",
+          "dates": { "event": "2026-11-27", "published": "2026-11-12", "deadline": "2026-11-30", "checked": "2026-11-19" },
+          "links": [
+            { "label": "Production Expert：Waves Black Friday Free Plugin 2026", "url": "https://www.production-expert.com/production-expert-1/waves-black-friday-free-plugin-2026-signup-now-open" }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "plugin",
+          "tags": ["access"],
+          "title": "免費 API 2500 型 bus 壓縮：MTHRBORD ACL2500",
+          "lead": "依實機量測做的立體聲 VCA bus 壓縮，有新舊兩種偵測模式、低頻不觸發的側鏈、乾溼混合。Mac 版有 AU 與 VST3，支援 Apple Silicon。",
+          "access": "free",
+          "limits": "沒有 AAX。要留 email 拿序號，一組可裝三台，啟用後可離線。文章沒寫免費是否永久。",
+          "dates": { "published": "2026-11-17", "checked": "2026-11-19" },
+          "links": [
+            { "label": "Bedroom Producers Blog：MTHRBORD ACL2500", "url": "https://bedroomproducersblog.com/2026/11/17/mthrbord-acl2500/" }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "production",
+          "tags": ["capability"],
+          "title": "Apogee Symphony I/O MK I 有了開源驅動",
+          "lead": "Apogee 官方驅動只支援到 macOS 14，獨立開發者拿到 Apogee 提供的舊原始碼，做出免費開源的驅動與控制程式，原生支援 Apple Silicon。11/17 的更新再加入 AD-16X、DA-16X、Rosetta 800 轉換器。",
+          "limits": "目前是測試版，各種卡的組合測試有限。Apogee 官方客服不處理這套驅動的問題。",
+          "dates": { "event": "2026-11-16", "published": "2026-11-16", "checked": "2026-11-19" },
+          "links": [
+            { "label": "Production Expert：Apogee Symphony I/O MK I Revived", "url": "https://www.production-expert.com/production-expert-1/apogee-symphony-i/o-mk-i-revived-for-modern-macs-by-free-open-source-drivers" }
+          ]
+        }
+      ],
+      "tracking_updates": [
+        { "track": "hx-stomp-used", "text": "Thomann 台灣站 HX Stomp 黑五特價 419.33 歐元（上週 503.36），活動到 11/30，到手下限約 18,621，頁面沒有 B-Stock，仍高於門檻。上期命中的 13,000 那筆，這週三個社團搜尋都不再出現，可能已售出或下架，貼文網址還在但讀不到售出標記。這週新出現一筆 HX Stomp 加 MIDI 控制器與擴充踏板的組合，18,000、不拆賣；另有一筆台北清單逐項標價，HX Stomp 16,000。都不算命中。", "links": [ { "label": "Thomann：Line6 HX Stomp", "url": "https://www.thomannmusic.com/en-tw/line6_hx_stomp.htm" } ] },
+        { "track": "hx-one-used", "text": "Reverb 寄得到台灣的最低一筆是英國賣家 220.51 美元加運費 20.67 美元，到手價下限約 8,362，11/15 上架、接受出價，只要殺到標價九五成就落進 8,000 門檻。Thomann 全新到手下限約 10,627，B-Stock 約 9,987。台灣個人賣家仍是 0 筆。", "links": [ { "label": "Thomann：Line6 HX One", "url": "https://www.thomannmusic.com/en-tw/line6_hx_one.htm" } ] },
+        { "track": "dn4816o-price", "text": "Thomann 仍是 279.83 歐元，頁面參考匯率下修，到手下限約 13,313。Reverb 出現第一筆二手（美國、Excellent、275 美元），但只寄美國本土。都還高於 12,900。教會要統編發票，海外管道只有外國發票加海關稅單，能不能報帳由你與財務同工判斷。", "links": [ { "label": "Thomann：Midas DN4816-O", "url": "https://www.thomannmusic.com/en-tw/midas_dn4816_o.htm" } ] }
+      ],
+      "corrections": []
+    },
     {
       "week": "2026-11-12",
       "schema": 2,

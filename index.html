@@ -523,7 +523,7 @@
    "stop_when": "購入或改變方案",
    "since": "2026-09-24",
    "status": "已命中",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-11-26",
    "history": [
     {
      "date": "2026-11-19",
@@ -560,7 +560,7 @@
    "stop_when": "購入或改變方案",
    "since": "2026-09-24",
    "status": "等待中",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-11-26",
    "history": [
     {
      "date": "2026-11-19",
@@ -589,7 +589,7 @@
    "stop_when": "Claude 可直接讀 Reddit，或不再需要 Reddit 資料",
    "since": "2026-10-07",
    "status": "等待中",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-11-26",
    "history": [
     {
      "date": "2026-10-07",
@@ -606,7 +606,7 @@
    "stop_when": "購入或改變方案",
    "since": "2026-11-12",
    "status": "等待中",
-   "last_checked": "2026-11-19",
+   "last_checked": "2026-11-26",
    "history": [
     {
      "date": "2026-11-19",
@@ -626,6 +626,196 @@
 <script type="application/json" id="weekly-reports">
 {
   "reports": [
+    {
+      "week": "2026-11-26",
+      "schema": 2,
+      "range": {
+        "from": "2026-11-18",
+        "to": "2026-11-26"
+      },
+      "items": [
+        {
+          "tier": "headline",
+          "domain": "ai",
+          "also": [
+            "design"
+          ],
+          "tags": [
+            "new",
+            "capability"
+          ],
+          "extended": false,
+          "title": "Claude 的 Artifact 可以裝成 Mac 與 Windows 桌面 App",
+          "lead": "11/24 起 Claude 桌面版測試「Install as app」，Artifact 裝好後有自己的圖示與視窗。它可以發通知、放進選單列。所有方案都能用，App 呼叫 Claude 的用量算進你的方案額度。",
+          "what": "在 Artifact 的分享選單選「Install as app」就能安裝。不需要打包、簽章或 API 金鑰，用的是你的 Claude 帳號。Artifact 改了，App 會自動更新。\n\n權限分三級。預設只能做瀏覽器做得到的事。第二級是 App 權限，例如置頂視窗、全域快捷鍵、通知。第三級是完全存取電腦，可以執行程式、讀寫與刪除檔案，不必每次詢問。\n\n完全存取只能給你自己做的 App；在 Team 與企業版，也可以給同組織成員做的 App。每次 App 更新都要重新授權，連你自己改也一樣。\n\n限制：要連網並登入 Claude 才能開；Claude Docs、Slides、Sheets 類的 Artifact 不能安裝；HIPAA 組織與混合部署不能用。Team 方案預設開啟、完全存取預設關閉；企業版要擁有者手動開啟。",
+          "why": "Artifact 原本是分享用的成品，這一步把它變成每天打開的工具。官方舉的例子是會議準備頁、出貨追蹤表，都是會定期拉資料、需要提醒的東西。\n\n跟一般網頁工具比，差別在通知、選單列與本機權限。代價是 App 綁在 Claude 帳號上，離線打不開；Anthropic 也明說不審查 App，完全存取只該給信得過的。",
+          "relation": "你的本機工具多是單檔 HTML，靠 GitHub Pages 或直接開檔案用。這功能只吃 Artifact，不吃本機檔；要用，得先把工具發佈成 Artifact。\n\n走線圖這類工具「直接開檔就能用」是硬前提，而這種 App 要聯網登入，兩者衝突，不適合拿來取代。比較適合的是需要通知或常駐選單列的小工具，例如你現在用自製 Mac App 做的額度與進度顯示。\n\n帳號分線後，教會線若在 Team 方案的組織帳號上，管理員可以決定開不開完全存取；個人 Pro 也能用。",
+          "limits": "官方部落格自述，測試版，沒有實測。系統版本需求、App 用量大約吃多少額度，文章都沒寫。文章也提醒：App 裡若有一部分來自別的網站，那部分可以不經詢問就改變。",
+          "dates": {
+            "event": "2026-11-24",
+            "published": "2026-11-24",
+            "deadline": "",
+            "checked": "2026-11-26"
+          },
+          "verdict": {
+            "level": "try",
+            "practice": "挑一個不需要本機檔案的小工具做成 Artifact，只給預設權限安裝。驗兩件事：離線時打不打得開、改版後會不會要你重新授權。"
+          },
+          "links": [
+            {
+              "label": "Claude：Turn artifacts into Mac and Windows apps",
+              "url": "https://claude.com/resources/articles/install-as-app"
+            }
+          ]
+        },
+        {
+          "tier": "main",
+          "domain": "production",
+          "also": [
+            "pa"
+          ],
+          "tags": [
+            "access"
+          ],
+          "extended": false,
+          "title": "SoundID 黑五：喇叭版 €149，Apollo 校正附加元件 €50",
+          "lead": "Sonarworks 黑五頁上，喇叭加耳機版從 €249 降到 €149，含量測麥克風的組合 €179。讓校正在 Apollo 裡跑的附加元件從 €79 降到 €50，Twin X 第一代在支援名單上。",
+          "what": "Sonarworks 官網黑五頁（11/26 讀取）的價格：\n\n- SoundID Reference 喇叭加耳機版 €149（原價 €249）；含量測麥克風 €179（原價 €299）。\n- 耳機版 €49（原價 €99）。\n- Apollo Monitor Correction 附加元件 €50（原價 €79）。\n- 附加元件加喇叭版的組合 €199（原價 €328）；再加量測麥克風 €229（原價 €378）。\n\n附加元件的需求：UAD 軟體 11.5.1 以上、Console 1.2.1 以上。SoundID Reference 要 5.12.1 以上，系統是 macOS 11 到 26。支援機型含 Twin X 第一代的 Duo、Quad 與 USB 版；Twin MkII 與 Arrow 不支援。",
+          "why": "附加元件把校正曲線放進 Apollo 的監聽路徑，用介面的 DSP 跑。所有從 Apollo 出去的聲音都會被校正，不必在 DAW 主軌掛插件，也不必靠系統層的軟體攔截。\n\n喇叭版這次是官網標價的六折，跟 9 月那次促銷同一個價位帶。",
+          "relation": "你家用監聽是 Genelec 8030C 接 Apollo Twin X，SoundID 喇叭版一直在等促銷；11/15 重評的結論是 Apollo 留著、加 SoundID 校正。\n\n要不要加附加元件，看你監聽是不是一律從 Apollo 出去。是的話，€199 組合比分開買便宜；手上沒有量測麥克風，就選含麥克風的 €229 組合。",
+          "limits": "價格是官網歐元標價，頁面沒寫截止日，也沒寫是否含稅；台灣結帳的幣別與稅後總價沒確認。附加元件會佔多少 DSP 沒查。支援機型與軟體需求來自 Sonarworks 與 UA 說明頁的搜尋摘要，沒有逐頁讀原文。",
+          "access": "sale",
+          "dates": {
+            "event": "2026 黑五",
+            "published": "",
+            "deadline": "",
+            "checked": "2026-11-26"
+          },
+          "verdict": {
+            "level": "try",
+            "practice": "先確認手上有沒有量測麥克風、UAD 版本是否到 11.5.1。到結帳頁看台幣稅後總價，再在 €199 與 €229 兩個組合之間選。"
+          },
+          "links": [
+            {
+              "label": "Sonarworks：Black Friday 價格頁",
+              "url": "https://www.sonarworks.com/black-friday"
+            },
+            {
+              "label": "Sonarworks：Apollo X 整合說明",
+              "url": "https://www.sonarworks.com/soundid-reference/integrations/ua-apollo-x"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "plugin",
+          "tags": [
+            "access"
+          ],
+          "title": "UA 黑五：十款原生插件任選一款 1 美元",
+          "lead": "11/26 至 11/30 結帳輸入代碼 BFPICK1，十款選一。名單含 LA-3A、Helios 69、Galaxy Tape Echo、Woodrow '55 音箱等，原生版不需要 Apollo。你的 UAD 已有 Brigade，挑別款比較划算。",
+          "limits": "Bedroom Producers Blog 轉述，UA 活動頁沒有逐頁讀。每個帳號限一款，十款都有不補別的。Cooper Time Cube 的 1 美元要另買滿 29 美元。你手上的 Brigade 是 DSP 版，原生版是否另計沒確認。",
+          "access": "sale",
+          "dates": {
+            "event": "2026-11-26",
+            "published": "2026-11-25",
+            "deadline": "2026-11-30",
+            "checked": "2026-11-26"
+          },
+          "links": [
+            {
+              "label": "Bedroom Producers Blog：UA Pick 1 for $1",
+              "url": "https://bedroomproducersblog.com/2026/11/25/universal-audio-black-friday/"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "instrument",
+          "tags": [
+            "new"
+          ],
+          "title": "TONE3000 推出 78 美元自組 NAM 踏板套件",
+          "lead": "TONE3000 與 Daisy Audio 推出開源的自組踏板，可載任何 NAM A2 模型與 IR。它有四組 preset、三段 EQ。約 150 個焊點，官方建議先有兩次自組經驗。",
+          "limits": "Guitar World 轉述，音質與延遲沒有量測。價格是 Daisy Seed3 模組 34.99 美元加 Tayda 零件包 42.99 美元，不含運費。同週 Mooer Future Flex 也加入 NAM A2 支援。",
+          "dates": {
+            "event": "2026-11-25",
+            "published": "2026-11-25",
+            "deadline": "",
+            "checked": "2026-11-26"
+          },
+          "links": [
+            {
+              "label": "Guitar World：TONE3000 DIY pedal kit",
+              "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "ai",
+          "tags": [
+            "capability"
+          ],
+          "title": "Gemini Mac 版加入電腦操作，先只開美國英文",
+          "lead": "11/19 起 Gemini Mac App 可以在隔離的背景視窗裡代你點選、輸入，操作本機檔案、App 與網頁，重要動作要你核准。目前只在美國以英文推出，台灣帳號暫時用不到。",
+          "limits": "Google 官方部落格自述。地區限制的註腳沒有讀，家庭方案或 AI Pro 能不能用沒確認。",
+          "dates": {
+            "event": "2026-11-19",
+            "published": "2026-11-19",
+            "deadline": "",
+            "checked": "2026-11-26"
+          },
+          "links": [
+            {
+              "label": "Google：Let Gemini tackle repetitive chores on your Mac",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "production",
+          "tags": [
+            "evidence"
+          ],
+          "extended": true,
+          "title": "四套 DAW 內建分軌分離的同曲試聽",
+          "lead": "Production Expert 把同一段混音丟進 Pro Tools、Nuendo、Studio Pro、Logic Pro 的四軌分離，附可逐軌切換的播放器。文章刻意不排名，只說本機分離免上傳，品質看素材。",
+          "limits": "只有試聽樣本，沒有量測指標；Logic 是哪一版文章沒寫。要比你在用的 Logic Stem Splitter，得自己戴耳機聽。",
+          "dates": {
+            "event": "",
+            "published": "2026-11-24",
+            "deadline": "",
+            "checked": "2026-11-26"
+          },
+          "links": [
+            {
+              "label": "Production Expert：DAW Stem Separators Tested",
+              "url": "https://www.production-expert.com/production-expert-1/daw-stem-separators-tested-listen-here"
+            }
+          ]
+        }
+      ],
+      "tracking_updates": [
+        {
+          "track": "hx-stomp-used",
+          "text": "台灣這週沒有新的個人掛牌。上期台北器材清單裡的 HX Stomp（16,000）已標售出，桃園那筆 18,000 的組合在 Marketplace 與社團都不再出現。Thomann 黑五價 419.33 歐元不變、活動到 11/30，到手下限約 18,578，頁面沒有 B-Stock。Reverb 寄得到台灣的最低仍是美國那筆，到手下限約 18,371，已有 4 人出價未成交。",
+          "links": []
+        },
+        {
+          "track": "hx-one-used",
+          "text": "上期 Reverb 最接近門檻的英國那筆（到手約 8,362）已不在架上。現在寄得到台灣的最低是美國一筆 Mint，到手下限約 9,203，不接受出價；奧地利那筆約 9,211，已有 12 人出價未成交。Thomann 全新到手下限約 10,602，這週頁面沒有 B-Stock。台灣個人賣家仍是 0 筆。",
+          "links": []
+        },
+        {
+          "track": "dn4816o-price",
+          "text": "Thomann 279.83 歐元不變，到手下限約 13,282。Reverb 二手仍只有美國那一筆，只寄美國本土。通伯 DN48 系列頁標 17,500（劃線 18,500），沒變。都還高於 12,900。教會要統編發票，海外管道只有外國發票加海關稅單，能不能報帳由你與財務同工判斷。",
+          "links": []
+        }
+      ],
+      "corrections": []
+    },
     {
       "week": "2026-11-19",
       "schema": 2,

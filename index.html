@@ -302,7 +302,7 @@
     {
       "key": "pa", "name": "PA 系統", "color": "var(--dustyblue)", "freq": "每週核心",
       "scope": "控台、擴充卡、stage box、喇叭、DI 與訊號盒、IEM、網路音訊、量測與校正。例子：WING MADI Card 這類既有系統的擴充路徑。",
-      "watch": ["Behringer 與 Midas：WING 全系列、擴充卡、stage box、韌體", "Allen & Heath、Yamaha、Soundcraft、DiGiCo 等控台", "Waves：SoundGrid 伺服器、授權模式", "網路音訊：Dante、AVB 與 Milan、AES67", "監聽與無線：Shure、Sennheiser、MIPRO、Behringer P16", "介面：Universal Audio（Apollo、Volt）、RME", "喇叭：Genelec 與主要 PA 喇叭品牌", "DI：Radial", "量測與校正：Smaart、Sonarworks SoundID"]
+      "watch": ["Behringer 與 Midas：WING 與 X32 全系列、擴充卡、stage box、韌體", "Music Tribe 營運消息：研發據點、維修與保固、零件供應", "Allen & Heath、Yamaha、Soundcraft、DiGiCo 等控台", "Waves：SoundGrid 伺服器、授權模式", "網路音訊：Dante、AVB 與 Milan、AES67", "監聽與無線：Shure、Sennheiser、MIPRO、Behringer P16", "介面：Universal Audio（Apollo、Volt）、RME", "喇叭：Genelec 與主要 PA 喇叭品牌", "DI：Radial", "量測與校正：Smaart、Sonarworks SoundID"]
     },
     {
       "key": "plugin", "name": "插件", "color": "var(--caramel)", "freq": "每週，放在短訊",
@@ -828,6 +828,78 @@
               "url": "https://openai.com/zh-Hant/index/bringing-dots-to-more-people-in-chatgpt/"
             }
           ]
+        },
+        {
+          "tier": "main",
+          "domain": "pa",
+          "tags": [
+            "new"
+          ],
+          "extended": false,
+          "title": "Behringer 確認 NAMM 發表 X32 V2",
+          "lead": "Behringer 12/1 在 Facebook 宣布，NAMM 會發表 X32 V2，連同一批新的數位控台。規格與價格未公布；6 月 InfoComm 原廠的說法是外觀小改、換新電源。",
+          "what": "官方貼文只說 NAMM 會發表 X32 V2，另有一批新的數位控台，沒有列型號、規格與價格。\n\n6 月 InfoComm，Behringer 攤位人員在 rAVe 的 31 秒短片裡說了四件事：X32 繼續生產；外觀小改；改得更好量產並換了新電源；Compact、Rack、全尺寸三台都有。現場展示的是深色機身的 X32 Compact 與 X32 Rack，面板配置與現行機相同。\n\n5 月官網曾短暫掛出 X32 V2 產品頁，列的規格與現行 X32 相同，12/3 已下架。",
+          "why": "X32 是 2012 年的平台，論壇一直在問會不會停產。這則確定 X32 線會延續，不會直接被 WING 取代。\n\n目前的證據指向量產改版，不是新一代。真正的未知是那批新控台：可能是新型號，也可能只是三台 V2 一起亮相。",
+          "relation": "教會的 X32 與 WING、WING Rack 用 AES50 串接。規格若不變，AES50 對串與場景檔應可沿用，現有機器不受影響。NAMM 規格表出來時，要看的是 AES50 還在不在、處理器有沒有換。",
+          "limits": "「量產改版」是依 InfoComm 短片與 5 月產品頁的推論，官方還沒有規格表。新控台陣容沒有任何官方細節。貼文約 192 則留言只讀了前 15 則，沒看到官方回覆規格。推翻條件：NAMM 規格表出現新 DSP、觸控螢幕、96 kHz，或拿掉 AES50。",
+          "dates": {
+            "event": "",
+            "published": "2026-12-01",
+            "deadline": "",
+            "checked": "2026-12-03"
+          },
+          "verdict": {
+            "level": "passive",
+            "practice": "現在不用動。NAMM 規格公布後先核三件事：AES50 還在不在、場景檔能不能與現行 X32 互讀、韌體是否共用。"
+          },
+          "links": [
+            {
+              "label": "Behringer Facebook：X32 V2. First look at NAMM.",
+              "url": "https://www.facebook.com/Behringer/posts/pfbid0FHFrKMP7yjS9KCNKWmh1ufYs1BKjrXLuKczDkNhJ531uxT9FYYSmwb9orXQ6A1o6l"
+            },
+            {
+              "label": "rAVe：InfoComm 2026 Behringer Presents X32",
+              "url": "https://ravepubs.com/rave-video/infocomm-2026-infocomm26-allie-wednesday-am-img-0023/"
+            },
+            {
+              "label": "Soundcheck：Behringer X32 V2 geleakt（12/1 更新）",
+              "url": "https://www.sound-check.de/veranstaltungstechnik/pa/behringer-x32-v2-geleakt-kommt-der-nachfolger-des-digitalmixer-klassikers/"
+            }
+          ]
+        },
+        {
+          "tier": "main",
+          "domain": "pa",
+          "tags": [
+            "capability"
+          ],
+          "extended": false,
+          "title": "Behringer 關閉德國研發中心，WING 由他地續管",
+          "lead": "Behringer 12/1 宣布關閉德國 Willich 研發中心。官方說 WING 與 X32 由英國、中國等地團隊繼續開發與維護韌體，維修與保固照常。",
+          "what": "官方貼文說：英國、中國與其他據點的研發團隊會繼續開發 WING、X32 與其他數位控台，並維護韌體。技術支援、保固與維修照現行管道進行。另說正在讓 Music Tribe 全產品的零件可以直接賣給使用者，11/27 另有一則貼文講同一件事。\n\n留言有人問是否因員工籌組工會而關廠，官方回覆：這是早就規劃、出於商業考量的決定。",
+          "why": "開發團隊換地，常見的影響是韌體更新變慢或方向改變。官方承諾繼續維護，但沒有給時程，也沒說 WING 的開發主力移到哪一地。",
+          "relation": "WING 是教會的主控台。雷達一直找不到 WING 韌體的穩定更新紀錄，官方 changelog 停在 2025 年 9 月。開發據點變動後更難追，下一版 WING 韌體的發布時間就是新團隊節奏的第一個資料點。",
+          "limits": "官方貼文沒寫 Willich 負責哪些產品、影響多少人。AltWire 報導稱受影響的是 WING 與 X32 開發團隊，這篇只讀到搜尋摘要。零件直購的範圍與台灣能不能買，沒查。",
+          "dates": {
+            "event": "2026-12-01",
+            "published": "2026-12-01",
+            "deadline": "",
+            "checked": "2026-12-03"
+          },
+          "verdict": {
+            "level": "passive",
+            "practice": "不用做什麼。下一版 WING 韌體發布時記下日期與改動量，跟過去的更新間隔比。"
+          },
+          "links": [
+            {
+              "label": "Behringer Facebook 粉專（12/1 貼文）",
+              "url": "https://www.facebook.com/behringer"
+            },
+            {
+              "label": "AltWire：Behringer Willich closure",
+              "url": "https://altwire.net/behringer-willich-closure-mixer-support/"
+            }
+          ]
         }
       ],
       "tracking_updates": [
@@ -846,7 +918,12 @@
           ]
         }
       ],
-      "corrections": []
+      "corrections": [
+        {
+          "date": "2026-12-03",
+          "text": "本期原本漏收 Behringer 12/1 的兩則 Facebook 貼文（X32 V2、Willich 研發中心關閉），當天補收為兩則主文。兩則只發在 Facebook，沒有影片也沒有新聞稿，原有的搜尋與官方頻道掃描都碰不到。下期起 Behringer 與 Midas 的 Facebook 粉專列入一手來源。"
+        }
+      ]
     },
     {
       "week": "2026-11-26",

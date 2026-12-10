@@ -523,8 +523,12 @@
    "stop_when": "購入或改變方案",
    "since": "2026-09-24",
    "status": "已命中",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-10",
    "history": [
+    {
+     "date": "2026-12-10",
+     "text": "命中。FB Marketplace 與一個二手社團（同一賣家重貼，算一筆）出現個人賣家 HX Stomp（非 XL，附原盒），二手良好，掛牌 15,000，新北市，賣家說使用不習慣，12/10 查核時標有存貨。Reverb：上期 429 美元那筆（104961142）已下架；寄得到台灣 6 筆，最低是美國 479＋48 美元，到手下限約 18,310（臺銀即期 33.09），接受出價需八成。Thomann 全新 503.36 歐元，到手下限約 21,586；B-Stock 從 15,517 台幣起，到手下限約 18,929。"
+    },
     {
      "date": "2026-11-19",
      "text": "Thomann 黑五特價 419.33 歐元（上週 503.36），到 11/30，到手下限約 18,621，頁面沒有 B-Stock。Reverb 寄得到台灣最低仍是美國 479 加運費 48 美元，到手下限約 18,272（臺銀即期 33.02），接受出價，要殺到標價八成才進門檻，已有 3 人出價未成交。上期命中的 13,000 那筆，三個社團搜尋都不再出現，狀態未確認。FB 新出現 HX Stomp 組合 18,000 不拆賣、台北清單單項 16,000，露天二手 18,500，都不算命中。"
@@ -560,8 +564,12 @@
    "stop_when": "購入或改變方案",
    "since": "2026-09-24",
    "status": "等待中",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-10",
    "history": [
+    {
+     "date": "2026-12-10",
+     "text": "Reverb 二手 22 筆，寄得到台灣 3 筆。新增美國 Very Good 一筆 225＋65 美元（12/9 上架，105357710），到手下限約 10,076。最低仍是奧地利 9,110、愛爾蘭 9,662，未命中。Thomann 全新到手下限約 10,513，沒有 B-Stock。台灣沒有個人賣家掛牌。"
+    },
     {
      "date": "2026-12-03",
      "text": "Reverb 與 Thomann 門檻從 8,000 改成 8,400，對齊主盤升級規劃的 HX One 目標價。照新門檻重看本期：Reverb 寄得到台灣的最低是奧地利一筆，到手下限約 9,093，仍未命中。"
@@ -593,7 +601,7 @@
    "stop_when": "Claude 可直接讀 Reddit，或不再需要 Reddit 資料",
    "since": "2026-10-07",
    "status": "等待中",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-10",
    "history": [
     {
      "date": "2026-10-07",
@@ -610,7 +618,7 @@
    "stop_when": "購入或改變方案",
    "since": "2026-11-12",
    "status": "等待中",
-   "last_checked": "2026-12-03",
+   "last_checked": "2026-12-10",
    "history": [
     {
      "date": "2026-11-19",
@@ -630,6 +638,257 @@
 <script type="application/json" id="weekly-reports">
 {
   "reports": [
+    {
+      "week": "2026-12-10",
+      "schema": 2,
+      "range": {
+        "from": "2026-12-02",
+        "to": "2026-12-10"
+      },
+      "items": [
+        {
+          "tier": "headline",
+          "domain": "ai",
+          "tags": [
+            "evidence"
+          ],
+          "extended": false,
+          "title": "AI 找到現行密碼弱點，美國要求加速改用後量子密碼",
+          "lead": "Anthropic 與 OpenAI 測試未發表的模型時，各自找到部分現行公開金鑰密碼的弱點，已私下通報美國政府。12/1 到 12/5，NSA、美國政府三個單位與九家科技公司連續發聲，要求立刻加速改用後量子密碼。",
+          "what": "12/1，NSA 發布「Immediate Actions to Push Toward Post-Quantum」。它要國安系統的營運者與供應商立刻加速遷移。它列了三步：盤點密碼依賴、評估風險、排序執行。盤點時要標出 P-384、P-521 以外的橢圓曲線（ECDH、ECDSA）與 EdDSA。\n\n12/2，國家網路總監辦公室、NSA、CISA 發聯合聲明。聲明說這些進展「不構成立即且大範圍的威脅」，但要大家現在就行動。同一天，Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle 九家公司聯合表態支持。它們呼籲各組織盡快改用 NIST 的後量子密碼標準。\n\n12/5，Anthropic 與 OpenAI 發聯合聲明。兩家各自在測試未發表模型時發現弱點，說弱點「在底層數學裡，一直都存在」。聲明說這不影響 NIST 的後量子標準，也不是對大眾的立即威脅。兩家把自家的遷移提前到 2027 年上半年完成，不公開方法與發現時間，並加了防護，避免模型協助開發新的密碼攻擊。",
+          "why": "過去推動後量子密碼的理由是「未來的量子電腦」。這次的理由換成 AI 已經找到的弱點，官方第一次把時程改成「立刻」。\n\n弱點在哪沒有公開。密碼學家 Filippo Valsorda 解讀 NSA 的清單，認為它等於點名 P-256、X25519、Ed25519 這類 256 位元曲線。他也推測攻擊可能不需要量子電腦。NSA 沒有證實這個解讀。這類曲線廣泛用在 HTTPS、SSH 與裝置韌體簽章。\n\nNSA 特別提到硬體：韌體簽章與硬體信任根的演算法，在裝置壽命內可能很難更新，採購時沒要求就可能得換硬體。",
+          "relation": "你不需要改任何設定。瀏覽器、macOS、iOS 的遷移由廠商推送，照常更新就好。\n\n比較值得留意的是會用很多年的設備：教會的網路設備、NAS，以及控台與 stage box 這類靠韌體更新的器材。之後採購新設備時，可以順手問廠商有沒有後量子的更新路線。你每天用的 Claude 不受影響，Anthropic 只說收緊了最強模型的存取與防護。",
+          "limits": "沒有任何官方文件說明是哪個演算法、弱到什麼程度。「256 位元曲線」是 Valsorda 的推論，NSA 未證實。NSA 的指令對象是國安系統，不是一般用戶；聯合聲明的語氣比 NSA 和緩，兩份文件答的是不同問題。消費端產品何時完成遷移沒有時程。另有報導說 Google 將停止信任使用 P-256 的憑證機構金鑰，我只在搜尋摘要看到、沒讀到原文，沒有寫進來。",
+          "dates": {
+            "event": "2026-12-01",
+            "published": "2026-12-05",
+            "deadline": "",
+            "checked": "2026-12-10"
+          },
+          "links": [
+            {
+              "label": "Anthropic 與 OpenAI 聯合聲明（12/5）",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            },
+            {
+              "label": "九家公司聯合聲明（12/2）",
+              "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+            },
+            {
+              "label": "Network World：NSA 要求立即遷移",
+              "url": "https://www.networkworld.com/article/4256431/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs-2.html"
+            },
+            {
+              "label": "Sophos：AI 與密碼學，已知與該做的事",
+              "url": "https://www.sophos.com/blog/ai-and-cryptography-what-we-know-what-to-do"
+            }
+          ]
+        },
+        {
+          "tier": "main",
+          "domain": "ai",
+          "also": [
+            "design"
+          ],
+          "tags": [
+            "new",
+            "access"
+          ],
+          "extended": false,
+          "title": "Claude 推出 Explore 頁，同事分享的 Artifact 可直接複製改做",
+          "lead": "12/9 起，Team 與企業版多了公司內部的 Explore 頁，可以瀏覽同事分享的 Artifact。按「Make your own」就能複製一份再改，Team 方案預設開啟。",
+          "what": "Explore 是 beta，網頁版與桌面版都有。Team 與企業版有公司內部的 Explore 頁，另有一個任何人都能瀏覽的公開頁。要發佈公開個人頁，需要 Ultra 方案。\n\n列出的規則：作者打開「Show on Explore」，作品才會出現；每個人只看得到自己本來就能開的 Artifact。複製得到的是私人副本，再用對話描述要改的地方。從公開頁複製的副本不帶原作存的資料。\n\n管理：Team 預設開啟，企業版預設關閉，要 Owner 開。Owner、管理員與他們指定的人可以把作品設為精選，作者關掉 Show on Explore 的除外。作者可以撤下自己的作品，Owner 可以撤下任何作品。HIPAA 組織暫不開放，公開頁不開放歐盟與英國。",
+          "why": "Artifact 原本是個人產出，Explore 讓它變成組織內的範本庫。同事看到好用的試算表或工具，不必請作者改，自己複製一份改成自己的版本。",
+          "relation": "你的教會線跑在 Team 帳號，Explore 已經預設開啟。上期的新版 projects 也是 Team 預設開，兩件事可以一起看設定。\n\n作品要作者自己打開 Show on Explore 才會列出，所以不會自動曝光。你在教會線做的工具頁，若想給同工複製改用，這是比傳連結更省事的路。",
+          "limits": "官方文章只寫 Team、企業版與 Ultra，沒提 Free、Pro、Max。功能是 beta，沒有實測同工端看到的畫面。",
+          "dates": {
+            "event": "2026-12-10",
+            "published": "2026-12-09",
+            "deadline": "",
+            "checked": "2026-12-10"
+          },
+          "verdict": {
+            "level": "try",
+            "practice": "Owner 先到組織設定確認 Explore 的開關。再挑一個要給同工用的 Artifact 打開 Show on Explore，請一位同工看是否列得出來、能否複製。"
+          },
+          "links": [
+            {
+              "label": "Claude：Find and build on artifacts your coworkers share",
+              "url": "https://claude.com/resources/articles/explore-artifacts"
+            }
+          ]
+        },
+        {
+          "tier": "main",
+          "domain": "pa",
+          "also": [
+            "production"
+          ],
+          "tags": [
+            "capability"
+          ],
+          "extended": false,
+          "title": "UAD 12.1：Apollo 新驅動預覽，支援 Logic Pro 13",
+          "lead": "UA 12/8 推出 UAD 12.1.0。macOS 有一版新架構的 Apollo 驅動可以先試。UA Connect 的更新流程改成一步完成，也修了 Intel Mac 跑 Logic Pro 13 的不穩。",
+          "what": "UA 版本說明列的新內容：\n\n一、macOS 預覽版驅動：針對 Apple silicon 最佳化，支援 macOS Tahoe 26 與下一版 Golden Gate 27。它使用 macOS 的 Driver Extension（使用者空間驅動），需要 Tahoe 26.2 以上。\n\n二、Windows 10、11 的新 WDM 驅動，改善所有 Thunderbolt 介面 Apollo 的穩定與效能。\n\n三、UA Connect 的下載與更新：一步套用更新，只下載較新的檔案，可選要安裝哪些插件格式。需要 UA Connect 1.11.2 以上。\n\n四、相容 Logic Pro 13，並修正 Intel Mac 上 UAD DSP 插件在 Logic Pro 13 的不穩。\n\n其餘是 Apollo X Gen 2 專屬功能（接 Volt 876 當 ADAT 擴充、監聽鏡像選項），以及兩款插件的高解析介面。",
+          "why": "UA 說新驅動用的是 macOS 較新的使用者空間驅動機制，目標是穩定與效率。這代表 Apollo 在新版 macOS 上的驅動方向，但這版仍標為預覽。UA Connect 的更新流程改寫，處理的是過去要開好幾個視窗、整包重下載的麻煩。",
+          "relation": "你家裡的 Apollo Twin X Duo 第一代跑 Logic，11/27 才處理過 UA Connect 一直轉圈。這版重寫了 UA Connect 的更新流程，可能有幫助，但版本說明沒有提到轉圈問題。\n\nApollo X Gen 2 的專屬功能跟你的機型無關。預覽驅動要 Tahoe 26.2 以上，說明沒有逐台列出支援機型。",
+          "limits": "全部是 UA 的版本說明，沒有實測。預覽驅動支援哪些 Apollo 機型，說明頁沒列。Logic Pro 13 的修正只寫 Intel Mac；FW//RADAR 也列 Apollo Twin X 最新為 12.1.0（12/8）。",
+          "dates": {
+            "event": "2026-12-08",
+            "published": "2026-12-08",
+            "deadline": "",
+            "checked": "2026-12-10"
+          },
+          "verdict": {
+            "level": "passive",
+            "practice": "先把 UA Connect 更新到 1.11.2 以上，再升 12.1，舊驅動照用即可。預覽驅動等正式版再說；升完開一個 Logic 13 專案，確認 UAD 插件載入正常。"
+          },
+          "links": [
+            {
+              "label": "UA：UAD DSP Plug-Ins & Drivers Release Notes",
+              "url": "https://help.uaudio.com/hc/en-us/articles/215270403-UAD-DSP-Plug-Ins-Drivers-Release-Notes"
+            },
+            {
+              "label": "FW//RADAR：Apollo Twin X",
+              "url": "https://fwradar.com/p/universal-audio-apollo-twin-x"
+            }
+          ]
+        },
+        {
+          "tier": "main",
+          "domain": "pa",
+          "tags": [
+            "new",
+            "capability"
+          ],
+          "extended": false,
+          "title": "A&H 推三款 96kHz 擴充 I/O，SQ 與 Qu 可接 ME 監聽",
+          "lead": "Allen & Heath 12/3 發表 GX2412、DX168-R、DX84 三款機架式擴充盒，給 dLive、Avantis、SQ、Qu 加輸入輸出。GX2412 的第二個 DX 埠，可以把 ME 個人監聽接到 Avantis、SQ、Qu。",
+          "what": "GX2412：24 個麥克風前級、12 個 line 輸出，3U。和較大的 GX4816 一樣，一條網路線接回控台，另有兩個 DX 埠可再串擴充盒。Sweetwater 標價 2,999 美元，預購中，預估 2027 年 1 月到貨。\n\nDX168-R：把 DX168 做成 2U 機架版，16 進 8 出，可冗餘或串接。\n\nDX84：1U，8 個 XLR 輸入、4 個 XLR 輸出，用在功放機櫃、控制室這類需要少量本地 I/O 的位置。\n\n三款都是 96kHz，有巡演規格的機架耳與內凹面板。A&H 產品經理說，使用者一直要求更小的 GX stage box、機架版 DX168，以及 AR2412、AR84 的 96kHz 替代品。",
+          "why": "A&H 的 96kHz 系統過去少了中型的機架 stage box。GX2412 補在 GX4816 與 DX168 之間，也讓 SQ、Qu 不必另外接設備就能掛 ME 個人監聽。",
+          "relation": "你 11 月做通用教會控台分級，比過 Qu-3、SQ-5、Avantis，stage box 是組合總價的一部分。GX2412 給 SQ、Qu 多了一個 24 進 12 出的選項，分級報告的 A&H I/O 段可以更新。\n\n世界之光是 WING 系統，這三台接不上，對主日現場沒有直接影響。",
+          "limits": "台灣代理價格與到貨這次沒查，DX168-R 與 DX84 的價格也沒查。GX2412 能串幾台 DX，bonedo 寫最多四台，Sweetwater 寫一台 DX32 或兩台 DX168；Qu 是否能接 GX2412，bonedo 寫相容，Sweetwater 頁只寫 dLive 與 SQ。兩處都以原廠規格表為準。",
+          "dates": {
+            "event": "2026-12-03",
+            "published": "2026-12-03",
+            "deadline": "",
+            "checked": "2026-12-10"
+          },
+          "verdict": {
+            "level": "skip",
+            "practice": "教會現場不必行動。下次更新控台分級報告時，把 GX2412 補進 SQ 與 Qu 的 stage box 選項，價格改查台灣代理。"
+          },
+          "links": [
+            {
+              "label": "bonedo：GX2412、DX168-R、DX84",
+              "url": "https://www.bonedo.de/artikel/allen-heath-gx2412-dx168-r-und-dx84-expander-erweitern-everything-i-o/"
+            },
+            {
+              "label": "Sweetwater：GX2412",
+              "url": "https://www.sweetwater.com/store/detail/GX2412--allen-and-heath-gx2412-rackmount-gx-i-o-expander"
+            },
+            {
+              "label": "Allen & Heath YouTube：三款新擴充盒",
+              "url": "https://www.youtube.com/watch?v=0VCdmtc6lZY"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "plugin",
+          "also": [
+            "instrument"
+          ],
+          "tags": [
+            "access"
+          ],
+          "title": "本週免費插件：SynthMaster 2 限免到 12/14",
+          "lead": "SynthMaster 2 完整版限時免費到 12/14，原價 49 美元，桌面與 iPad 都有。另有兩套免費吉他音箱：ToneGrid 內建 300 個 NAM 擷取，ML Sound Lab 的 Amped Omni Free 含三台音箱與一組踏板。",
+          "access": "claim",
+          "limits": "取得方式：SynthMaster 2 限時領取到 12/14，ToneGrid 與 Amped Omni Free 是永久免費版。SynthMaster 2 的文章沒寫授權是否永久，結帳要填姓名與地址。ToneGrid 的外掛版不能再掛其他 VST3，要掛外部音箱插件得用獨立程式。Amped Omni Free 試用付費音箱時會間歇斷音。",
+          "dates": {
+            "published": "2026-12-09",
+            "deadline": "2026-12-14",
+            "checked": "2026-12-10"
+          },
+          "links": [
+            {
+              "label": "BPB：SynthMaster 2 免費到 12/14",
+              "url": "https://bedroomproducersblog.com/2026/12/07/synthmaster-free-december-14/"
+            },
+            {
+              "label": "BPB：ToneGrid",
+              "url": "https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/"
+            },
+            {
+              "label": "BPB：Amped Omni Free",
+              "url": "https://bedroomproducersblog.com/2026/12/08/amped-omni-guitar-amp/"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "design",
+          "also": [
+            "ai"
+          ],
+          "tags": [
+            "new",
+            "capability"
+          ],
+          "title": "Gemini 換上 Nano Banana 3，能只改圖中一個物件",
+          "lead": "Google 12/8 在 Gemini 推出圖像模型 Nano Banana 3。它能辨認畫面上的個別物件，只改其中一個而不動其餘部分，也能輸出透明背景、用 @ 叫出自訂風格。AI Pro 一次最多出 10 張。",
+          "limits": "官方文章沒提中文字的呈現，也沒給解析度數字；沒有實測。",
+          "dates": {
+            "published": "2026-12-08",
+            "checked": "2026-12-10"
+          },
+          "links": [
+            {
+              "label": "Google：Nano Banana 3 in Gemini",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+            }
+          ]
+        },
+        {
+          "tier": "brief",
+          "domain": "production",
+          "also": [
+            "pa"
+          ],
+          "tags": [
+            "new"
+          ],
+          "title": "Behringer 76：1176 D/E 版複刻，約 200 美元",
+          "lead": "Behringer 推出 76，複刻黑面板、低噪聲電路的 1176 Revision D/E。Thomann 189 歐元、Sweetwater 199 美元，目前預購，預計數個月內出貨。",
+          "limits": "gearnews 文章沒寫外型（機架或其他形式）；價格與出貨狀態取自該文；12/10 在 Thomann 台灣站搜尋找不到 76 的商品頁，台灣代理也沒查。沒有實測。",
+          "dates": {
+            "published": "2026-12-03",
+            "checked": "2026-12-10"
+          },
+          "links": [
+            {
+              "label": "gearnews：Behringer 76",
+              "url": "https://www.gearnews.com/behringer-76-studio/"
+            }
+          ]
+        }
+      ],
+      "tracking_updates": [
+        {
+          "track": "hx-stomp-used",
+          "text": "命中。FB Marketplace 與一個二手社團出現個人賣家的 HX Stomp（非 XL，附原盒），二手良好，掛牌 15,000，新北市，12/10 查核時標有存貨。Reverb 上期 429 美元那筆已下架，寄得到台灣的最低回到美國 479 加運費 48 美元，到手下限約 18,310。",
+          "links": []
+        },
+        {
+          "track": "hx-one-used",
+          "text": "Reverb 新增一筆美國 Very Good 掛牌（225 加運費 65 美元，12/9 上架），到手下限約 10,076。寄得到台灣的最低仍是奧地利那筆，約 9,110，未命中。",
+          "links": []
+        }
+      ],
+      "corrections": []
+    },
     {
       "week": "2026-12-03",
       "schema": 2,
